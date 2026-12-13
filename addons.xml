@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addons>
+<addon id="plugin.program.fafatv.installer" name="Fafá TV - Instalador" version="1.1.0" provider-name="Fafá TV">
+  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+  <extension point="xbmc.python.pluginsource" library="default.py"><provides>executable</provides></extension>
+  <extension point="xbmc.addon.metadata">
+    <summary>Instala a build Fafá TV</summary>
+    <description>Baixa e instala a build completa da Fafá TV: tela, addons e configurações.</description>
+    <platform>all</platform>
+    <assets><icon>icon.png</icon></assets>
+  </extension>
+</addon>
+</addons>
