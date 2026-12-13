@@ -1,2 +1,2 @@
-# FAFATV
+# fafatv
 Iptv do Fafá 
